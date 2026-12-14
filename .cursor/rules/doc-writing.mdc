@@ -1,0 +1,8 @@
+---
+globs: "**/*.md"
+alwaysApply: false
+---
+
+新增或修改 Markdown 前，先读取并遵循以下规范。
+
+@docs/rules/doc-writing.md

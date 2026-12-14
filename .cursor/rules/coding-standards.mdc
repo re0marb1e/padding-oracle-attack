@@ -1,0 +1,8 @@
+---
+globs: "**/*.ts,**/*.tsx,**/*.mts,**/*.js,**/*.jsx,**/*.mjs,**/*.cjs"
+alwaysApply: false
+---
+
+修改代码前，先读取并遵循以下规范。
+
+@docs/rules/coding-standards.md

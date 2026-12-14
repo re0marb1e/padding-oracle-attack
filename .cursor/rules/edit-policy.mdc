@@ -1,0 +1,7 @@
+---
+alwaysApply: true
+---
+
+修改仓库文件前，先读取并遵循以下规则。
+
+@docs/rules/edit-policy.md
