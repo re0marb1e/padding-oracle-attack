@@ -39,12 +39,14 @@ function matchedPatchRules(command) {
     if (isAbsolute(target) || target.startsWith(`..${sep}`)) continue;
     extensions.add(extname(target));
   }
-  return rules.patch.filter((rule) => rule.extensions.some((extension) => extensions.has(extension)));
+  return rules.patch.filter((rule) =>
+    rule.extensions.some((extension) => extensions.has(extension)),
+  );
 }
 
 function sessionMarker(file) {
   const key = JSON.stringify([root, input.session_id, input.agent_id, file]);
-  return join(tmpdir(), `codex-ts-repo-rules-${createHash('sha256').update(key).digest('hex')}`);
+  return join(tmpdir(), `codex-rules-${createHash('sha256').update(key).digest('hex')}`);
 }
 
 function claim(file) {
